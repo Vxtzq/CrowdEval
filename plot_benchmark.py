@@ -41,14 +41,14 @@ QWEN_BASELINES = {
 }
 
 LOGOS = {
-    "Crowd-v1": "assets/logos/crowd.png",
+    "Crowd-v1.5": "assets/logos/crowd.png",
     "Qwen2.5-0.5B": "assets/logos/qwen25.png",
     "Qwen3-0.6B": "assets/logos/qwen3.png",
     "Qwen3.5-0.8B": "assets/logos/qwen35.png",
 }
 
 COLORS = {
-    "Crowd-v1": "#D1D5DB",      # Gray 300
+    "Crowd-v1.5": "#D1D5DB",      # Gray 300
     "Qwen3.5-0.8B": "#8B5CF6",  # Violet 500
     "Qwen3-0.6B": "#A78BFA",    # Violet 400
     "Qwen2.5-0.5B": "#C4B5FD"   # Violet 300
@@ -129,7 +129,7 @@ def main():
     with open(latest_file, "r") as f:
         res = json.load(f)
         
-    crowd_key = "Crowd-v1"
+    crowd_key = "Crowd-v1.5"
     data = []
     for task in TASKS:
         if task in res["results"]:
@@ -146,7 +146,7 @@ def main():
     axes = axes.flatten()
     
     plt.rcParams['font.sans-serif'] = "Arial"
-    models_order = ["Crowd-v1", "Qwen3.5-0.8B", "Qwen3-0.6B", "Qwen2.5-0.5B"]
+    models_order = ["Crowd-v1.5", "Qwen3.5-0.8B", "Qwen3-0.6B", "Qwen2.5-0.5B"]
     
     for i, task in enumerate(TASKS):
         ax = axes[i]
@@ -177,7 +177,7 @@ def main():
 
     # Legend
     legend_patches = [
-        patches.Patch(color=COLORS["Crowd-v1"], label="Crowd-v1"),
+        patches.Patch(color=COLORS["Crowd-v1.5"], label="Crowd-v1.5"),
         patches.Patch(color=COLORS["Qwen3.5-0.8B"], label="Qwen3.5-0.8B"),
         patches.Patch(color=COLORS["Qwen3-0.6B"], label="Qwen3-0.6B"),
         patches.Patch(color=COLORS["Qwen2.5-0.5B"], label="Qwen2.5-0.5B"),
@@ -191,8 +191,9 @@ def main():
     plt.subplots_adjust(bottom=0.1, hspace=0.35)
     
     Path("results").mkdir(exist_ok=True)
-    
+
     plt.savefig(OUTPUT_PATH, dpi=300, bbox_inches='tight', pad_inches=0.1, facecolor='white')
+
     plt.show()
     print(f"✅ Benchmarks grid saved to {OUTPUT_PATH}")
 if __name__ == "__main__":
