@@ -172,9 +172,9 @@ def main() -> None:
     args = parser.parse_args()
 
     if args.model_dir is None:
-        print("No --model-dir provided. Auto-downloading Vxtzq/Crowd-v1 from Hugging Face...")
+        print("No --model-dir provided. Auto-downloading Vxtzq/Crowd-v1.5 from Hugging Face...")
         repo_path = snapshot_download(
-            repo_id="Vxtzq/Crowd-v1",
+            repo_id="Vxtzq/Crowd-v1.5",
             allow_patterns=[
                 "config.json", 
                 "training_state.json", 
@@ -237,7 +237,7 @@ def main() -> None:
     )
 
     payload = {
-        "model": "Vxtzq/Crowd-v1",
+        "model": "Vxtzq/Crowd-v1.5",
         "model_kind": "base",
         "step": step,
         "checkpoint": metadata,
@@ -258,7 +258,7 @@ def main() -> None:
     print(f"Saved {out}", flush=True)
 
     md_lines = []
-    md_lines.append(f"# Crowd-v1 Benchmark (Step {step})")
+    md_lines.append(f"# Crowd-v1.5 Benchmark (Step {step})")
     md_lines.append(f"**Revision**: `{metadata['revision']}`")
     md_lines.append(f"**Params**: {metadata['parameter_count_loaded']}")
     md_lines.append("")
