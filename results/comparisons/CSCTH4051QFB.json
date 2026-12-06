@@ -1,0 +1,707 @@
+{
+  "schema": "qroze.crowdgpt.release/1",
+  "published_on": "2026-12-02",
+  "comparison": {
+    "boards": [
+      {
+        "benchmark": "arc_easy",
+        "filter": "none",
+        "group": "",
+        "headline": true,
+        "higher_is_better": true,
+        "metric": "acc",
+        "references": 3,
+        "rows": [
+          {
+            "entry": "Y5XR6J9KGG1E",
+            "evaluated_at": 1796200532.703,
+            "harness": "lm-eval 0.4.13",
+            "model": "olmo-2-1b-base",
+            "n": 2376,
+            "n_of": null,
+            "rank": 1,
+            "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+            "role": "reference",
+            "stderr": 0.00915180590154416,
+            "value": 0.726010101010101
+          },
+          {
+            "entry": "CSCTH4051QFB",
+            "evaluated_at": 1796200008.976,
+            "harness": "lm-eval 0.4.13",
+            "model": "qwen3-0.6b-base",
+            "n": 2376,
+            "n_of": null,
+            "rank": 2,
+            "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+            "role": "reference",
+            "stderr": 0.009757948730670471,
+            "value": 0.6544612794612794
+          },
+          {
+            "entry": "TNJXKZ12471B",
+            "evaluated_at": 1796200256.866,
+            "harness": "lm-eval 0.4.13",
+            "model": "tinyllama-1.1b-base",
+            "n": 2376,
+            "n_of": null,
+            "rank": 3,
+            "revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+            "role": "reference",
+            "stderr": 0.010037412763064506,
+            "value": 0.6035353535353535
+          },
+          {
+            "entry": "X4TDW7E7X448",
+            "evaluated_at": 1796199830.455,
+            "harness": "lm-eval 0.4.13",
+            "model": "crowd-v1-5",
+            "n": 2376,
+            "n_of": null,
+            "rank": 4,
+            "revision": "6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+            "role": "subject",
+            "stderr": 0.009314833302936464,
+            "value": 0.2904040404040404
+          }
+        ],
+        "scale": "fraction",
+        "shots": 0,
+        "subjects": 1
+      },
+      {
+        "benchmark": "arc_easy",
+        "filter": "none",
+        "group": "",
+        "headline": false,
+        "higher_is_better": true,
+        "metric": "acc_norm",
+        "references": 3,
+        "rows": [
+          {
+            "entry": "Y5XR6J9KGG1E",
+            "evaluated_at": 1796200532.703,
+            "harness": "lm-eval 0.4.13",
+            "model": "olmo-2-1b-base",
+            "n": 2376,
+            "n_of": null,
+            "rank": 1,
+            "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+            "role": "reference",
+            "stderr": 0.009066789565615746,
+            "value": 0.734006734006734
+          },
+          {
+            "entry": "CSCTH4051QFB",
+            "evaluated_at": 1796200008.976,
+            "harness": "lm-eval 0.4.13",
+            "model": "qwen3-0.6b-base",
+            "n": 2376,
+            "n_of": null,
+            "rank": 2,
+            "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+            "role": "reference",
+            "stderr": 0.010131882498192881,
+            "value": 0.5787037037037037
+          },
+          {
+            "entry": "TNJXKZ12471B",
+            "evaluated_at": 1796200256.866,
+            "harness": "lm-eval 0.4.13",
+            "model": "tinyllama-1.1b-base",
+            "n": 2376,
+            "n_of": null,
+            "rank": 3,
+            "revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+            "role": "reference",
+            "stderr": 0.010202832385415715,
+            "value": 0.5526094276094277
+          },
+          {
+            "entry": "X4TDW7E7X448",
+            "evaluated_at": 1796199830.455,
+            "harness": "lm-eval 0.4.13",
+            "model": "crowd-v1-5",
+            "n": 2376,
+            "n_of": null,
+            "rank": 4,
+            "revision": "6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+            "role": "subject",
+            "stderr": 0.009212077524656682,
+            "value": 0.2798821548821549
+          }
+        ],
+        "scale": "fraction",
+        "shots": 0,
+        "subjects": 1
+      },
+      {
+        "benchmark": "hellaswag",
+        "filter": "none",
+        "group": "",
+        "headline": true,
+        "higher_is_better": true,
+        "metric": "acc_norm",
+        "references": 3,
+        "rows": [
+          {
+            "entry": "Y5XR6J9KGG1E",
+            "evaluated_at": 1796200532.703,
+            "harness": "lm-eval 0.4.13",
+            "model": "olmo-2-1b-base",
+            "n": 10042,
+            "n_of": null,
+            "rank": 1,
+            "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+            "role": "reference",
+            "stderr": 0.004637944965914483,
+            "value": 0.68442541326429
+          },
+          {
+            "entry": "TNJXKZ12471B",
+            "evaluated_at": 1796200256.866,
+            "harness": "lm-eval 0.4.13",
+            "model": "tinyllama-1.1b-base",
+            "n": 10042,
+            "n_of": null,
+            "rank": 2,
+            "revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+            "role": "reference",
+            "stderr": 0.004904747752286936,
+            "value": 0.5919139613622785
+          },
+          {
+            "entry": "CSCTH4051QFB",
+            "evaluated_at": 1796200008.976,
+            "harness": "lm-eval 0.4.13",
+            "model": "qwen3-0.6b-base",
+            "n": 10042,
+            "n_of": null,
+            "rank": 3,
+            "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+            "role": "reference",
+            "stderr": 0.004975696076240663,
+            "value": 0.5375423222465644
+          },
+          {
+            "entry": "X4TDW7E7X448",
+            "evaluated_at": 1796199830.455,
+            "harness": "lm-eval 0.4.13",
+            "model": "crowd-v1-5",
+            "n": 10042,
+            "n_of": null,
+            "rank": 4,
+            "revision": "6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+            "role": "subject",
+            "stderr": 0.004379594059141427,
+            "value": 0.2604062935670185
+          }
+        ],
+        "scale": "fraction",
+        "shots": 0,
+        "subjects": 1
+      },
+      {
+        "benchmark": "hellaswag",
+        "filter": "none",
+        "group": "",
+        "headline": false,
+        "higher_is_better": true,
+        "metric": "acc",
+        "references": 3,
+        "rows": [
+          {
+            "entry": "Y5XR6J9KGG1E",
+            "evaluated_at": 1796200532.703,
+            "harness": "lm-eval 0.4.13",
+            "model": "olmo-2-1b-base",
+            "n": 10042,
+            "n_of": null,
+            "rank": 1,
+            "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+            "role": "reference",
+            "stderr": 0.004989099611536765,
+            "value": 0.5082652857996415
+          },
+          {
+            "entry": "TNJXKZ12471B",
+            "evaluated_at": 1796200256.866,
+            "harness": "lm-eval 0.4.13",
+            "model": "tinyllama-1.1b-base",
+            "n": 10042,
+            "n_of": null,
+            "rank": 2,
+            "revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+            "role": "reference",
+            "stderr": 0.004964579685712524,
+            "value": 0.44981079466241786
+          },
+          {
+            "entry": "CSCTH4051QFB",
+            "evaluated_at": 1796200008.976,
+            "harness": "lm-eval 0.4.13",
+            "model": "qwen3-0.6b-base",
+            "n": 10042,
+            "n_of": null,
+            "rank": 3,
+            "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+            "role": "reference",
+            "stderr": 0.004909509538524931,
+            "value": 0.4106751643098984
+          },
+          {
+            "entry": "X4TDW7E7X448",
+            "evaluated_at": 1796199830.455,
+            "harness": "lm-eval 0.4.13",
+            "model": "crowd-v1-5",
+            "n": 10042,
+            "n_of": null,
+            "rank": 4,
+            "revision": "6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+            "role": "subject",
+            "stderr": 0.004370875625258676,
+            "value": 0.2588129854610635
+          }
+        ],
+        "scale": "fraction",
+        "shots": 0,
+        "subjects": 1
+      },
+      {
+        "benchmark": "lambada_openai",
+        "filter": "none",
+        "group": "",
+        "headline": true,
+        "higher_is_better": true,
+        "metric": "acc",
+        "references": 3,
+        "rows": [
+          {
+            "entry": "Y5XR6J9KGG1E",
+            "evaluated_at": 1796200532.703,
+            "harness": "lm-eval 0.4.13",
+            "model": "olmo-2-1b-base",
+            "n": 5153,
+            "n_of": null,
+            "rank": 1,
+            "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+            "role": "reference",
+            "stderr": 0.006651420096937458,
+            "value": 0.648554240248399
+          },
+          {
+            "entry": "TNJXKZ12471B",
+            "evaluated_at": 1796200256.866,
+            "harness": "lm-eval 0.4.13",
+            "model": "tinyllama-1.1b-base",
+            "n": 5153,
+            "n_of": null,
+            "rank": 2,
+            "revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+            "role": "reference",
+            "stderr": 0.006860579569392429,
+            "value": 0.5866485542402484
+          },
+          {
+            "entry": "CSCTH4051QFB",
+            "evaluated_at": 1796200008.976,
+            "harness": "lm-eval 0.4.13",
+            "model": "qwen3-0.6b-base",
+            "n": 5153,
+            "n_of": null,
+            "rank": 3,
+            "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+            "role": "reference",
+            "stderr": 0.006947507504929638,
+            "value": 0.5363865709295556
+          },
+          {
+            "entry": "X4TDW7E7X448",
+            "evaluated_at": 1796199830.455,
+            "harness": "lm-eval 0.4.13",
+            "model": "crowd-v1-5",
+            "n": 5153,
+            "n_of": null,
+            "rank": 4,
+            "revision": "6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+            "role": "subject",
+            "stderr": 0.00019406171162429653,
+            "value": 0.00019406171162429653
+          }
+        ],
+        "scale": "fraction",
+        "shots": 0,
+        "subjects": 1
+      },
+      {
+        "benchmark": "lambada_openai",
+        "filter": "none",
+        "group": "",
+        "headline": false,
+        "higher_is_better": false,
+        "metric": "perplexity",
+        "references": 3,
+        "rows": [
+          {
+            "entry": "Y5XR6J9KGG1E",
+            "evaluated_at": 1796200532.703,
+            "harness": "lm-eval 0.4.13",
+            "model": "olmo-2-1b-base",
+            "n": 5153,
+            "n_of": null,
+            "rank": 1,
+            "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+            "role": "reference",
+            "stderr": 0.12374466626142169,
+            "value": 5.1881449516094005
+          },
+          {
+            "entry": "TNJXKZ12471B",
+            "evaluated_at": 1796200256.866,
+            "harness": "lm-eval 0.4.13",
+            "model": "tinyllama-1.1b-base",
+            "n": 5153,
+            "n_of": null,
+            "rank": 2,
+            "revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+            "role": "reference",
+            "stderr": 0.17875067761202515,
+            "value": 6.918241101696505
+          },
+          {
+            "entry": "CSCTH4051QFB",
+            "evaluated_at": 1796200008.976,
+            "harness": "lm-eval 0.4.13",
+            "model": "qwen3-0.6b-base",
+            "n": 5153,
+            "n_of": null,
+            "rank": 3,
+            "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+            "role": "reference",
+            "stderr": 0.2855616320072642,
+            "value": 9.589942967560482
+          },
+          {
+            "entry": "X4TDW7E7X448",
+            "evaluated_at": 1796199830.455,
+            "harness": "lm-eval 0.4.13",
+            "model": "crowd-v1-5",
+            "n": 5153,
+            "n_of": null,
+            "rank": 4,
+            "revision": "6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+            "role": "subject",
+            "stderr": 47832.150168596025,
+            "value": 646749.3630210599
+          }
+        ],
+        "scale": "raw",
+        "shots": 0,
+        "subjects": 1
+      },
+      {
+        "benchmark": "piqa",
+        "filter": "none",
+        "group": "",
+        "headline": true,
+        "higher_is_better": true,
+        "metric": "acc_norm",
+        "references": 3,
+        "rows": [
+          {
+            "entry": "Y5XR6J9KGG1E",
+            "evaluated_at": 1796200532.703,
+            "harness": "lm-eval 0.4.13",
+            "model": "olmo-2-1b-base",
+            "n": 1838,
+            "n_of": null,
+            "rank": 1,
+            "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+            "role": "reference",
+            "stderr": 0.009963625892809592,
+            "value": 0.7600652883569097
+          },
+          {
+            "entry": "TNJXKZ12471B",
+            "evaluated_at": 1796200256.866,
+            "harness": "lm-eval 0.4.13",
+            "model": "tinyllama-1.1b-base",
+            "n": 1838,
+            "n_of": null,
+            "rank": 2,
+            "revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+            "role": "reference",
+            "stderr": 0.010336761992404487,
+            "value": 0.7317736670293797
+          },
+          {
+            "entry": "CSCTH4051QFB",
+            "evaluated_at": 1796200008.976,
+            "harness": "lm-eval 0.4.13",
+            "model": "qwen3-0.6b-base",
+            "n": 1838,
+            "n_of": null,
+            "rank": 3,
+            "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+            "role": "reference",
+            "stderr": 0.010706248242753826,
+            "value": 0.6985854189336235
+          },
+          {
+            "entry": "X4TDW7E7X448",
+            "evaluated_at": 1796199830.455,
+            "harness": "lm-eval 0.4.13",
+            "model": "crowd-v1-5",
+            "n": 1838,
+            "n_of": null,
+            "rank": 4,
+            "revision": "6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+            "role": "subject",
+            "stderr": 0.011665133500637203,
+            "value": 0.49455930359085964
+          }
+        ],
+        "scale": "fraction",
+        "shots": 0,
+        "subjects": 1
+      },
+      {
+        "benchmark": "piqa",
+        "filter": "none",
+        "group": "",
+        "headline": false,
+        "higher_is_better": true,
+        "metric": "acc",
+        "references": 3,
+        "rows": [
+          {
+            "entry": "Y5XR6J9KGG1E",
+            "evaluated_at": 1796200532.703,
+            "harness": "lm-eval 0.4.13",
+            "model": "olmo-2-1b-base",
+            "n": 1838,
+            "n_of": null,
+            "rank": 1,
+            "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+            "role": "reference",
+            "stderr": 0.009948120385337331,
+            "value": 0.7611534276387377
+          },
+          {
+            "entry": "TNJXKZ12471B",
+            "evaluated_at": 1796200256.866,
+            "harness": "lm-eval 0.4.13",
+            "model": "tinyllama-1.1b-base",
+            "n": 1838,
+            "n_of": null,
+            "rank": 2,
+            "revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+            "role": "reference",
+            "stderr": 0.010356595421852079,
+            "value": 0.7301414581066377
+          },
+          {
+            "entry": "CSCTH4051QFB",
+            "evaluated_at": 1796200008.976,
+            "harness": "lm-eval 0.4.13",
+            "model": "qwen3-0.6b-base",
+            "n": 1838,
+            "n_of": null,
+            "rank": 3,
+            "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+            "role": "reference",
+            "stderr": 0.010678556398149066,
+            "value": 0.7013057671381937
+          },
+          {
+            "entry": "X4TDW7E7X448",
+            "evaluated_at": 1796199830.455,
+            "harness": "lm-eval 0.4.13",
+            "model": "crowd-v1-5",
+            "n": 1838,
+            "n_of": null,
+            "rank": 4,
+            "revision": "6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+            "role": "subject",
+            "stderr": 0.01164922999434743,
+            "value": 0.5266594124047879
+          }
+        ],
+        "scale": "fraction",
+        "shots": 0,
+        "subjects": 1
+      }
+    ],
+    "evaluated_at": 1796200532.703,
+    "harness": {
+      "commit": "ddd67220430a2470529f25fd5c05a576ca1057a0",
+      "name": "lm-eval",
+      "version": "0.4.13"
+    },
+    "id": "CSCTH4051QFB",
+    "label": "Full splits, zero-shot (CUDA bfloat16)",
+    "models": [
+      {
+        "first_at": 1796199830.455,
+        "id": "crowd-v1-5",
+        "last_at": 1796199830.455,
+        "name": "Crowd-v1.5",
+        "params_b": 1.007788032,
+        "precision": "bfloat16",
+        "revision": "6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+        "revisions": [
+          "6a1560e0ed9b656859c0dea2e17b61f0ca158682"
+        ],
+        "role": "subject",
+        "source_url": "https://huggingface.co/Vxtzq/Crowd-v1.5/tree/6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+        "weights_sha256": "42839b53b87a6f84a9aeeff02cdea7cf0dfc405155c4c4c6bedd5825db251173"
+      },
+      {
+        "first_at": 1796200532.703,
+        "id": "olmo-2-1b-base",
+        "last_at": 1796200532.703,
+        "name": "OLMo 2 1B Base",
+        "params_b": 1.484916736,
+        "precision": "bfloat16",
+        "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+        "revisions": [
+          "a1847dff35000b4271fa70afc5db10fd29fedbdf"
+        ],
+        "role": "reference",
+        "source_url": "https://huggingface.co/allenai/OLMo-2-0425-1B/tree/a1847dff35000b4271fa70afc5db10fd29fedbdf",
+        "weights_sha256": ""
+      },
+      {
+        "first_at": 1796200008.976,
+        "id": "qwen3-0.6b-base",
+        "last_at": 1796200008.976,
+        "name": "Qwen3-0.6B-Base",
+        "params_b": 0.59604992,
+        "precision": "bfloat16",
+        "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+        "revisions": [
+          "da87bfb608c14b7cf20ba1ce41287e8de496c0cd"
+        ],
+        "role": "reference",
+        "source_url": "https://huggingface.co/Qwen/Qwen3-0.6B-Base/tree/da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+        "weights_sha256": ""
+      },
+      {
+        "first_at": 1796200256.866,
+        "id": "tinyllama-1.1b-base",
+        "last_at": 1796200256.866,
+        "name": "TinyLlama 1.1B Base",
+        "params_b": 1.100048384,
+        "precision": "bfloat16",
+        "revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+        "revisions": [
+          "59f6f375b26bde864a6ca194a9a3044570490064"
+        ],
+        "role": "reference",
+        "source_url": "https://huggingface.co/TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T/tree/59f6f375b26bde864a6ca194a9a3044570490064",
+        "weights_sha256": ""
+      }
+    ],
+    "precision": "bfloat16",
+    "run_id": "crowdgpt-a368c3313a414b549658cbfc25583951"
+  },
+  "reproduction": {
+    "method": [
+      "The full run scored the four pinned evaluation splits on CUDA in bfloat16 at batch size 16 and a 2,048-token context. Every model used zero shots and the entire evaluation split.",
+      "Crowd-v1.5 used a pinned Qwen3 tokenizer. Each reference model used the tokenizer from its own pinned repository. The JSON publishes the tokenizer and dataset revisions, implementation checksums, environment versions and seeds without machine-specific paths.",
+      "LAMBADA sanity check. The stored full-run exact-match score is 1 out of 5,153 (about 0.0194%). The earlier one-decimal display rounded it to 0.0%. The two 64-item pilot runs reported zero correct answers."
+    ],
+    "sanity_check": {
+      "benchmark": "lambada_openai",
+      "metric": "acc",
+      "correct": 1,
+      "evaluated": 5153,
+      "fraction": 0.00019406171162429653
+    },
+    "environment": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.25.0",
+      "batch_size": 16,
+      "context_tokens": 2048,
+      "seeds": {
+        "random_seed": 0,
+        "numpy_seed": 1234,
+        "torch_seed": 1234,
+        "fewshot_seed": 1234
+      }
+    },
+    "datasets": {
+      "arc_easy": {
+        "dataset": "allenai/ai2_arc",
+        "revision": "210d026faf9955653af8916fad021475a3f00453",
+        "split": "test",
+        "available": 2376
+      },
+      "piqa": {
+        "dataset": "baber/piqa",
+        "revision": "142f6d7367fd9877f0fb3b5734ea6a545f54cdd1",
+        "split": "validation",
+        "available": 1838
+      },
+      "hellaswag": {
+        "dataset": "Rowan/hellaswag",
+        "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+        "split": "validation",
+        "available": 10042
+      },
+      "lambada_openai": {
+        "dataset": "EleutherAI/lambada_openai",
+        "revision": "900124bf3b8235c6daf21033af9948b3f07346c4",
+        "split": "test",
+        "available": 5153
+      }
+    },
+    "models": {
+      "crowd-v1-5": {
+        "revision": "6a1560e0ed9b656859c0dea2e17b61f0ca158682",
+        "tokenizer": {
+          "model": "Qwen/Qwen3-0.6B",
+          "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+        },
+        "artifacts": {
+          "model": {
+            "sha256": "42839b53b87a6f84a9aeeff02cdea7cf0dfc405155c4c4c6bedd5825db251173",
+            "bytes": 1315574872
+          },
+          "engram": {
+            "sha256": "0e838db454fd69e5606c0d12e6ec33a29417497f16446ab073a1ea570c01e2ed",
+            "bytes": 700001368
+          }
+        },
+        "inference_source_sha256": "bafee5867959580f8a8dc887a11d2b27a6bd413315eab6625263746e3eb1d59d"
+      },
+      "olmo-2-1b-base": {
+        "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+        "tokenizer": {
+          "model": "allenai/OLMo-2-0425-1B",
+          "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf"
+        }
+      },
+      "qwen3-0.6b-base": {
+        "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+        "tokenizer": {
+          "model": "Qwen/Qwen3-0.6B-Base",
+          "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd"
+        }
+      },
+      "tinyllama-1.1b-base": {
+        "revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+        "tokenizer": {
+          "model": "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T",
+          "revision": "59f6f375b26bde864a6ca194a9a3044570490064"
+        }
+      }
+    },
+    "runner": {
+      "name": "crowdgpt-box benchmark",
+      "source_sha256": "e44eecd420306a53d9793cd074a6302c1668e0ca36da71b8aed703aaa01ac33d",
+      "invocation": "crowdgpt-box benchmark --full --device cuda --compare \\\n  --tasks arc_easy piqa hellaswag lambada_openai \\\n  --weights \"$CROWD_TRUNK\" --engram \"$CROWD_ENGRAM\"",
+      "invocation_note": "Equivalent invocation for the pinned runner. Set CROWD_TRUNK and CROWD_ENGRAM to the two checkpoint files in the benchmark guest. Verify them against the JSON checksums."
+    }
+  }
+}

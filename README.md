@@ -5,6 +5,40 @@
 git clone https://github.com/Vxtzq/CrowdEval && cd CrowdEval
 pip install -r requirements.txt
 ```
+
+## Interactive results dashboard
+
+```bash
+python render_dashboard.py
+```
+
+Open `results/dashboard.html` in a browser. The report is self-contained and
+runs offline with Python 3.9+. It uses saved evaluation JSON and needs no GPU
+or Python packages. Pass a results directory or `--output FILE` to choose
+different input or output paths.
+
+- Pick a checkpoint to see benchmark scores, the exact metric and filter,
+  few-shot settings and sample counts when recorded, and standard errors.
+  Hover or tap a chart to inspect a point. Use the arrow keys to inspect with
+  a keyboard and Enter to select a checkpoint. Trend lines follow training
+  step and connect results with matching recorded settings.
+- Select **Qroze independent evaluation** to see how its Crowd-v1.5 checkpoint
+  ranked against pinned OLMo, Qwen, and TinyLlama checkpoints on matched
+  splits. The [original Qroze publication](https://qroze.com/crowdgpt/runs/CSCTH4051QFB)
+  contains the exact evaluation inputs and methods.
+- Open **Training history** for project-reported loss and cumulative tokens
+  in the applied rounds of the pinned Crowd-v1.5 training log.
+- Download a checkpoint's scores as CSV, including model revisions, task
+  settings, counts, raw score fractions, standard errors, and matched ranks.
+
+The renderer reads milestone `step_*.json` files in `results/`, single-run
+results in `results/json/`, and harder benchmarks in `results/hard_json/`.
+It also reads published Qroze comparison JSON in `results/comparisons/` and an
+optional `results/training.json` snapshot. To use a newer training snapshot,
+pass `--training-log FILE` with `source_commit`, `updated_at`, and `rounds` in
+the format of the included file. Each round is `[unix_seconds, round, loss,
+tokens]` and represents an applied training update.
+
 ## Singular benchmark (to push on the main repo to be seen on site)
 ```bash
 python eval_checkpoint.py --benchmark
