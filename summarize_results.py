@@ -8,12 +8,6 @@ import csv
 import json
 from pathlib import Path
 
-import matplotlib
-
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
-
-
 TASKS = {
     "hellaswag": "acc_norm,none",
     "piqa": "acc_norm,none",
@@ -57,6 +51,11 @@ def main() -> None:
     print(f"Wrote {len(rows)} checkpoints to {output}")
 
     if rows:
+        import matplotlib
+
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+
         fig, ax = plt.subplots(figsize=(10, 6))
         for task in TASKS:
             points = [
