@@ -1,2 +1,6 @@
 lm_eval
-seaborne
+seaborn
+torch
+safetensors
+transformers
+accelerate
